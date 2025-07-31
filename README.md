@@ -183,6 +183,10 @@ int transmit_power_override = 0;
 
 /* Manual Transmit Power Control */
 ```
+## Command-line task manager
+
+A small script `task_manager.py` is provided for keeping personal task lists.
+See [TASKS.md](TASKS.md) for usage.
 
 ## Submitting patches
 
